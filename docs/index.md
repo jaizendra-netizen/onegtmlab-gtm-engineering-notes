@@ -30,3 +30,7 @@ The work is building the conditions for the right account to receive the right m
 [GTM Engineering Is Not a Job Title](https://www.onegtmlab.dev/blog/gtm-engineering-is-not-a-job-title) on the OneGTMLab blog.
 
 OneGTMLab builds outbound systems, lead research, and CRM and workflow automation for B2B teams: [www.onegtmlab.dev](https://www.onegtmlab.dev).
+
+## Notes
+
+- [DataForSEO's cheap SERP price: the queue, the multipliers and the $50 floor](dataforseo-api-cost-notes.md)
