@@ -3,3 +3,4 @@ site_description: Notes on GTM engineering for B2B teams, from OneGTMLab.
 nav:
   - Home: index.md
   - DataForSEO API cost notes: dataforseo-api-cost-notes.md
+  - Build a simple lead scoring sheet: build-a-simple-lead-scoring-sheet.md

@@ -34,3 +34,4 @@ OneGTMLab builds outbound systems, lead research, and CRM and workflow automatio
 ## Notes
 
 - [DataForSEO's cheap SERP price: the queue, the multipliers and the $50 floor](dataforseo-api-cost-notes.md)
+- [Build a simple lead scoring sheet before you buy any software](build-a-simple-lead-scoring-sheet.md)
