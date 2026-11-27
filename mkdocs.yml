@@ -5,3 +5,4 @@ nav:
   - DataForSEO API cost notes: dataforseo-api-cost-notes.md
   - Build a simple lead scoring sheet: build-a-simple-lead-scoring-sheet.md
   - "Reach the 5 percent now, build for the 95": reach-the-5-percent-now-build-for-the-95-a-learning-order-for-ai-gtm.md
+  - "Guard Rails for an Email Validation API: Blocks, Hosts and Safe Test Data": guard-rails-for-an-email-validation-api-blocks-hosts-and-safe-test-data.md
